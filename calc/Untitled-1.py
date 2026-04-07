@@ -1,0 +1,2 @@
+myname = "Ritesh "
+print(myname)
